@@ -15,6 +15,7 @@
 | 规则集名称 | 说明 | 包含核心域名 | GitHub Raw 链接 |
 | :--- | :--- | :--- | :--- |
 | **`AI.list`** | 全面 AI 规则 | OpenAI / Claude / Gemini / Cursor / Grok 等 | `https://raw.githubusercontent.com/coderdkai/ruleset/master/Clash/Ruleset/AI.list` |
+| **`Antigravity.list`** | 反重力 (Antigravity) 专属规则 | cloudcode-pa / antigravity.google / OAuth / 实测 IP | `https://raw.githubusercontent.com/coderdkai/ruleset/master/Clash/Ruleset/Antigravity.list` |
 | **`Crypto.list`** | 加密货币交易所 | Binance / OKX / Bybit 等 | `https://raw.githubusercontent.com/coderdkai/ruleset/master/Clash/Ruleset/Crypto.list` |
 | **`LinuxDo.list`** | Linux.do 论坛与生态 | Linux.do / oaifree 等 | `https://raw.githubusercontent.com/coderdkai/ruleset/master/Clash/Ruleset/LinuxDo.list` |
 | **`ProxyGFW.list`** | 个人最高优先级强制代理域名 | 个人自建 VPS / 应急节点 | `https://raw.githubusercontent.com/coderdkai/ruleset/master/Clash/Ruleset/ProxyGFW.list` |

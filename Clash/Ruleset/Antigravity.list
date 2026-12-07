@@ -1,0 +1,58 @@
+# NAME: Antigravity
+# AUTHOR: coderdkai
+# REPO: https://github.com/coderdkai/ruleset
+# UPDATED: 2026-12-07
+# DESCRIPTION: Antigravity (反重力) Service Domains & Resolved IPs
+# --- 核心 API / 推理 / 配额 / 项目解析 ---
+DOMAIN,alkalicognition.googleapis.com
+DOMAIN,cloudaistudio.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,generativelanguage.googleapis.com
+
+# --- OAuth 授权与账号 ---
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,www.googleapis.com
+
+# --- 官网与自动更新 ---
+DOMAIN,antigravity-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN-SUFFIX,antigravity.google
+
+# --- 实测解析 IPv4 (no-resolve) ---
+IP-CIDR,108.177.98.84/32,no-resolve
+IP-CIDR,172.217.112.4/32,no-resolve
+IP-CIDR,172.217.113.4/32,no-resolve
+IP-CIDR,172.217.114.4/32,no-resolve
+IP-CIDR,172.217.115.4/32,no-resolve
+IP-CIDR,172.217.116.4/32,no-resolve
+IP-CIDR,172.217.117.4/32,no-resolve
+IP-CIDR,172.217.118.4/32,no-resolve
+IP-CIDR,172.217.119.4/32,no-resolve
+IP-CIDR,192.179.26.81/32,no-resolve
+IP-CIDR,192.179.26.95/32,no-resolve
+IP-CIDR,34.111.134.1/32,no-resolve
+IP-CIDR,34.143.72.2/32,no-resolve
+IP-CIDR,34.143.73.2/32,no-resolve
+IP-CIDR,34.143.74.2/32,no-resolve
+IP-CIDR,34.143.75.2/32,no-resolve
+IP-CIDR,34.143.76.2/32,no-resolve
+IP-CIDR,34.143.77.2/32,no-resolve
+IP-CIDR,34.143.78.2/32,no-resolve
+IP-CIDR,34.143.79.2/32,no-resolve
+
+# --- 实测解析 IPv6 (no-resolve) ---
+IP-CIDR6,2001:4860:4840:400::/64,no-resolve
+IP-CIDR6,2001:4860:4843:400::/64,no-resolve
+IP-CIDR6,2001:4860:4844:400::/64,no-resolve
+IP-CIDR6,2001:4860:4846:400::/64,no-resolve
+IP-CIDR6,2001:4860:4847:400::/64,no-resolve
+IP-CIDR6,2600:1900:4240:200::/64,no-resolve
+IP-CIDR6,2600:1900:4241:200::/64,no-resolve
+IP-CIDR6,2600:1900:4244:200::/64,no-resolve
+IP-CIDR6,2600:1901:81d4:200::/64,no-resolve
+IP-CIDR6,2607:f8b0:400e:c06::54/128,no-resolve
+IP-CIDR6,2607:f8b0:400e:c07::5f/128,no-resolve
+IP-CIDR6,2607:f8b0:400e:c08::451/128,no-resolve

@@ -1,7 +1,7 @@
 # NAME: Crypto
 # AUTHOR: coderdkai
 # REPO: https://github.com/coderdkai/ruleset
-# UPDATED: 2026-09-13
+# UPDATED: 2026-12-07
 # DESCRIPTION: Cryptocurrency Exchanges Ruleset (Binance, OKX, Bybit, etc.)
 # --- [Binance / 币安] ---
 DOMAIN-SUFFIX,binance.charity
